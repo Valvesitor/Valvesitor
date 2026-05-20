@@ -1,71 +1,125 @@
-# Olá, eu sou Vitor Alves 👋  
-### Também conhecido como **Valvesitor**
+<div align="center">
 
-Sou o proprietário da **The Wanted Sole Studio**, uma marca focada em criação visual, sistemas personalizados e experiências digitais para organização, customização e apresentação de projetos.
+# ⚒️ TWS Identity Forge
 
-Atualmente desenvolvo o **TWS Identity Forge**, uma ferramenta criada para transformar ideias em identidades visuais organizadas, modernas e funcionais.
+### by **The Wanted Sole Studio**
 
----
+Olá, eu sou **Vitor Alves**, também conhecido como **Valvesitor**.  
+Sou o proprietário da **The Wanted Sole Studio** e criador do **TWS Identity Forge**, um sistema visual desenvolvido para transformar ideias em identidades digitais organizadas, estilosas e funcionais.
 
-## 💼 The Wanted Sole Studio
-
-A **The Wanted Sole Studio** nasceu com o objetivo de unir estilo, identidade e tecnologia em sistemas visuais únicos.
-
-Meu foco é criar painéis, interfaces e ferramentas que ajudam na montagem, organização e apresentação de projetos digitais com mais personalidade e profissionalismo.
+</div>
 
 ---
 
-## 🚀 Projeto principal
+## 🖤 Sobre a The Wanted Sole Studio
 
-### ⚒️ TWS Identity Forge
+A **The Wanted Sole Studio** é uma marca focada em criação visual, customização digital e desenvolvimento de sistemas com identidade própria.
 
-O **TWS Identity Forge** é um sistema desenvolvido para criação, organização e personalização de identidades visuais.
+Meu objetivo é criar ferramentas que unam **design, organização e tecnologia**, oferecendo uma experiência mais profissional para quem trabalha com projetos visuais, outfits, previews, painéis e personalização.
 
-Ele reúne recursos para montar projetos, aplicar itens, salvar favoritos, organizar categorias, criar previews e manter tudo em uma interface prática, moderna e bem estruturada.
-
-A ideia do projeto é funcionar como uma verdadeira **forja de identidade**, onde cada elemento visual pode ser moldado, ajustado e apresentado de forma única.
+> **Onde estilo, identidade e tecnologia são forjados.**
 
 ---
 
-## ✨ Recursos do projeto
+## ⚒️ Projeto Principal
 
-- Organização de projetos visuais  
-- Sistema de preview  
-- Painel de favoritos  
-- Categorias personalizadas  
-- Ferramentas laterais  
-- Área de itens aplicados  
-- Bloco de notas para rascunhos  
-- Interface moderna e estilizada  
-- Suporte para customização visual  
+# TWS Identity Forge
+
+O **TWS Identity Forge** é uma ferramenta criada para construir, organizar e apresentar identidades visuais de forma moderna e prática.
+
+O projeto funciona como uma verdadeira **forja de identidade**, onde cada item, detalhe e categoria pode ser moldado para criar uma experiência visual única.
+
+Ele foi pensado para ajudar na criação de projetos digitais com mais controle, organização e personalidade.
 
 ---
 
-## 🛠️ Tecnologias e habilidades
+## ✨ O que o sistema oferece
 
-- HTML  
-- CSS  
-- JavaScript  
-- Design de Interface  
-- Sistemas Interativos  
-- Organização Visual  
-- Customização de Layouts  
+### 🎨 Criação Visual
+Estrutura para montar projetos com identidade própria, mantendo tudo organizado em uma interface moderna e intuitiva.
+
+### 👁️ Sistema de Preview
+Área dedicada para visualizar os itens aplicados e acompanhar o resultado do projeto em tempo real.
+
+### ⭐ Painel de Favoritos
+Sistema para salvar itens importantes por categorias, facilitando o acesso rápido aos elementos mais usados.
+
+### 🧩 Itens Aplicados
+Controle dos elementos já utilizados no projeto, permitindo visualizar, remover e organizar cada item com praticidade.
+
+### 🛠️ Painel de Ferramentas
+Área lateral com funções importantes para manter o fluxo de criação mais limpo, rápido e eficiente.
+
+### 💡 Sistema de Iluminação
+Recurso visual pensado para melhorar a apresentação dos itens e deixar o preview mais elegante.
+
+### 📝 Bloco de Notas
+Espaço para rascunhos, ideias rápidas, observações e planejamento durante o processo de criação.
+
+### 🎫 Central de Atendimento
+Modelo organizado para suporte, com categorias, prazos e direcionamento para melhorar a comunicação com clientes.
 
 ---
 
-## 🎯 Objetivo
+## 🚀 Objetivo do Projeto
 
-Meu objetivo é criar sistemas com identidade própria, visual marcante e uso prático, sempre buscando transformar ideias simples em experiências digitais mais completas e profissionais.
+O **TWS Identity Forge** nasceu com a ideia de ser mais do que uma ferramenta visual.
+
+Ele foi criado para ser uma base de criação, organização e apresentação de projetos, ajudando a transformar ideias soltas em algo mais completo, bonito e profissional.
+
+O foco é entregar:
+
+- Visual moderno
+- Organização prática
+- Interface estilizada
+- Experiência intuitiva
+- Identidade única
+- Ferramentas úteis para criação
+- Personalização de projetos digitais
 
 ---
 
-## 📌 Contato
+## 🧠 Tecnologias e habilidades
+
+<div align="center">
+
+![HTML](https://img.shields.io/badge/HTML-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Design UI](https://img.shields.io/badge/UI%20Design-111111?style=for-the-badge)
+![Interface](https://img.shields.io/badge/Interface-111111?style=for-the-badge)
+![Customização](https://img.shields.io/badge/Customização-111111?style=for-the-badge)
+
+</div>
+
+---
+
+## 📌 Status
+
+Atualmente o **TWS Identity Forge** está em desenvolvimento e evolução constante.
+
+Novas funções, melhorias visuais e ajustes de experiência estão sendo adicionados para tornar o sistema cada vez mais completo, bonito e funcional.
+
+---
+
+## 🌐 Contato
+
+<div align="center">
 
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qE29trG84u)
 
+</div>
 
 ---
 
-> **The Wanted Sole Studio**  
-> Onde identidade, estilo e tecnologia são forjados.
+<div align="center">
+
+## The Wanted Sole Studio
+
+### Identidade. Estilo. Tecnologia.
+
+**TWS Identity Forge**  
+Forjando experiências visuais com personalidade.
+
+</div>
