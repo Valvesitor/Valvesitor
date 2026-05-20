@@ -3,37 +3,41 @@
 
 Sou o proprietário da **The Wanted Sole Studio**, uma marca focada em criação visual, sistemas personalizados e experiências digitais para organização, customização e apresentação de projetos.
 
-Atualmente desenvolvo ferramentas voltadas para **outfits, painéis interativos, previews visuais, favoritos, suporte e organização de itens**.
+Atualmente desenvolvo o **TWS Identity Forge**, uma ferramenta criada para transformar ideias em identidades visuais organizadas, modernas e funcionais.
 
 ---
 
 ## 💼 The Wanted Sole Studio
 
-A **The Wanted Sole Studio** nasceu com o objetivo de transformar ideias visuais em sistemas funcionais, modernos e organizados.
+A **The Wanted Sole Studio** nasceu com o objetivo de unir estilo, identidade e tecnologia em sistemas visuais únicos.
 
-Trabalho com criação de interfaces, scripts e painéis que ajudam a deixar projetos mais profissionais, práticos e com uma identidade própria.
+Meu foco é criar painéis, interfaces e ferramentas que ajudam na montagem, organização e apresentação de projetos digitais com mais personalidade e profissionalismo.
 
 ---
 
-## 🚀 Projetos em desenvolvimento
+## 🚀 Projeto principal
 
-### 👟 TWS Outfit Builder
-Sistema voltado para montagem e organização de outfits, permitindo visualizar combinações, aplicar itens e estruturar projetos de forma mais prática.
+### ⚒️ TWS Identity Forge
 
-### ⭐ Painel de Favoritos
-Ferramenta para salvar itens favoritos por categorias, facilitando o acesso rápido aos elementos mais usados durante a criação.
+O **TWS Identity Forge** é um sistema desenvolvido para criação, organização e personalização de identidades visuais.
 
-### 🧰 Painel de Ferramentas
-Área dedicada para organizar funções importantes do sistema, mantendo tudo acessível sem poluir a interface principal.
+Ele reúne recursos para montar projetos, aplicar itens, salvar favoritos, organizar categorias, criar previews e manter tudo em uma interface prática, moderna e bem estruturada.
 
-### 💡 Sistema de Iluminação
-Recurso pensado para ajustar a apresentação visual dos itens e deixar o preview mais bonito e profissional.
+A ideia do projeto é funcionar como uma verdadeira **forja de identidade**, onde cada elemento visual pode ser moldado, ajustado e apresentado de forma única.
 
-### 📝 Bloco de Notas
-Espaço fixo para anotações rápidas, rascunhos e ideias durante o processo de criação.
+---
 
-### 🎫 Central de Atendimento
-Modelo de suporte organizado para clientes, com categorias, prazos e direcionamento para melhorar a comunicação.
+## ✨ Recursos do projeto
+
+- Organização de projetos visuais  
+- Sistema de preview  
+- Painel de favoritos  
+- Categorias personalizadas  
+- Ferramentas laterais  
+- Área de itens aplicados  
+- Bloco de notas para rascunhos  
+- Interface moderna e estilizada  
+- Suporte para customização visual  
 
 ---
 
@@ -43,25 +47,25 @@ Modelo de suporte organizado para clientes, com categorias, prazos e direcioname
 - CSS  
 - JavaScript  
 - Design de Interface  
-- Organização de Painéis  
-- Sistemas Visuais Interativos  
+- Sistemas Interativos  
+- Organização Visual  
 - Customização de Layouts  
 
 ---
 
 ## 🎯 Objetivo
 
-Meu foco é criar sistemas com visual marcante, funcionamento prático e identidade própria, sempre buscando melhorar a experiência de quem usa e de quem cria.
+Meu objetivo é criar sistemas com identidade própria, visual marcante e uso prático, sempre buscando transformar ideias simples em experiências digitais mais completas e profissionais.
 
 ---
 
 ## 📌 Contato
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
-[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](#)
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qE29trG84u)
+
 
 ---
 
 > **The Wanted Sole Studio**  
-> Onde identidade, estilo e tecnologia se encontram.
+> Onde identidade, estilo e tecnologia são forjados.
