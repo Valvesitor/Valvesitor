@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://cdn.discordapp.com/attachments/1547660903246200873/1547688293175533679/Gemini_Generated_Image_uqv5gluqv5gluqv5.jpg?ex=6aa4548b&is=6aa3030b&hm=3d5dff9978798e7944b041b38384bded24d078de01250d4fd15c1d9a74adf1db&" width="900" alt="TWS Identity Forge Banner">
+
+<br><br>
+
 # ⚒️ TWS Identity Forge
 
 ### by **The Wanted Sole Studio**
@@ -36,27 +40,35 @@ Ele foi pensado para ajudar na criação de projetos digitais com mais controle,
 ## ✨ O que o sistema oferece
 
 ### 🎨 Criação Visual
+
 Estrutura para montar projetos com identidade própria, mantendo tudo organizado em uma interface moderna e intuitiva.
 
 ### 👁️ Sistema de Preview
+
 Área dedicada para visualizar os itens aplicados e acompanhar o resultado do projeto em tempo real.
 
 ### ⭐ Painel de Favoritos
+
 Sistema para salvar itens importantes por categorias, facilitando o acesso rápido aos elementos mais usados.
 
 ### 🧩 Itens Aplicados
+
 Controle dos elementos já utilizados no projeto, permitindo visualizar, remover e organizar cada item com praticidade.
 
 ### 🛠️ Painel de Ferramentas
+
 Área lateral com funções importantes para manter o fluxo de criação mais limpo, rápido e eficiente.
 
 ### 💡 Sistema de Iluminação
+
 Recurso visual pensado para melhorar a apresentação dos itens e deixar o preview mais elegante.
 
 ### 📝 Bloco de Notas
+
 Espaço para rascunhos, ideias rápidas, observações e planejamento durante o processo de criação.
 
 ### 🎫 Central de Atendimento
+
 Modelo organizado para suporte, com categorias, prazos e direcionamento para melhorar a comunicação com clientes.
 
 ---
@@ -69,13 +81,13 @@ Ele foi criado para ser uma base de criação, organização e apresentação de
 
 O foco é entregar:
 
-- Visual moderno
-- Organização prática
-- Interface estilizada
-- Experiência intuitiva
-- Identidade única
-- Ferramentas úteis para criação
-- Personalização de projetos digitais
+- 🎨 Visual moderno
+- 📁 Organização prática
+- 🖥️ Interface estilizada
+- ⚡ Experiência intuitiva
+- 🖤 Identidade única
+- 🛠️ Ferramentas úteis para criação
+- ✨ Personalização de projetos digitais
 
 ---
 
@@ -102,12 +114,15 @@ Novas funções, melhorias visuais e ajustes de experiência estão sendo adicio
 
 ---
 
-## 🌐 Contato
+## 🌐 Comunidade & Contato
 
 <div align="center">
 
+<a href="https://discord.gg/qE29trG84u">
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qE29trG84u)
+<img src="https://img.shields.io/badge/Discord-The%20Wanted%20Sole%20Studio-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+
+</a>
 
 </div>
 
@@ -119,7 +134,12 @@ Novas funções, melhorias visuais e ajustes de experiência estão sendo adicio
 
 ### Identidade. Estilo. Tecnologia.
 
-**TWS Identity Forge**  
-Forjando experiências visuais com personalidade.
+**TWS Identity Forge**
+
+*Forjando experiências visuais com personalidade.*
+
+<br>
+
+⚒️ **Built by Valvesitor**
 
 </div>
