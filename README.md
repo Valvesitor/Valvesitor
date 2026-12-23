@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://forgeped.tebex.io/">
-    <img src="https://dunb17ur4ymx4.cloudfront.net/webstore/logos/4f07146edc3b06fda9a28b556a0570649ed887cd.png" alt="ForgePed Studio" width="680" />
+    <img src="./ForgePed_GitHub_Header.png" alt="ForgePed Studio" width="680" />
   </a>
 
   <h3>Creative Development &amp; Digital Assets</h3>
