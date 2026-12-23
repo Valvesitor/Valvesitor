@@ -1,145 +1,67 @@
 <div align="center">
+  <a href="https://forgeped.tebex.io/">
+    <img src="https://dunb17ur4ymx4.cloudfront.net/webstore/logos/4f07146edc3b06fda9a28b556a0570649ed887cd.png" alt="ForgePed Studio" width="680" />
+  </a>
 
-<img src="https://cdn.discordapp.com/attachments/1547660903246200873/1547688293175533679/Gemini_Generated_Image_uqv5gluqv5gluqv5.jpg?ex=6aa4548b&is=6aa3030b&hm=3d5dff9978798e7944b041b38384bded24d078de01250d4fd15c1d9a74adf1db&" width="900" alt="TWS Identity Forge Banner">
-
-<br><br>
-
-# ⚒️ TWS Identity Forge
-
-### by **The Wanted Sole Studio**
-
-Olá, eu sou **Vitor Alves**, também conhecido como **Valvesitor**.  
-Sou o proprietário da **The Wanted Sole Studio** e criador do **TWS Identity Forge**, um sistema visual desenvolvido para transformar ideias em identidades digitais organizadas, estilosas e funcionais.
-
+  <h3>Creative Development &amp; Digital Assets</h3>
+  <p>Design · Development · Customization</p>
+  <p><a href="https://forgeped.tebex.io/"><img alt="Official Store" src="https://img.shields.io/badge/OFFICIAL%20STORE-161616?style=for-the-badge&amp;logoColor=D8AE68"></a> <a href="https://docs.thewantedsolestudio.com/"><img alt="Documentation" src="https://img.shields.io/badge/DOCUMENTATION-D8AE68?style=for-the-badge&amp;logoColor=161616"></a> <a href="https://discord.gg/4f5At8hJqy"><img alt="Discord" src="https://img.shields.io/badge/DISCORD-161616?style=for-the-badge&amp;logo=discord&amp;logoColor=D8AE68"></a></p>
 </div>
 
 ---
 
-## 🖤 Sobre a The Wanted Sole Studio
+## Olá, sou Vitor Alves — Valvesitor
 
-A **The Wanted Sole Studio** é uma marca focada em criação visual, customização digital e desenvolvimento de sistemas com identidade própria.
+Sou fundador da **ForgePed Studio**, um estúdio independente que une desenvolvimento, design e criação de recursos digitais. Trabalho com ferramentas para jogos, scripts, interfaces, personagens personalizados e assets, buscando qualidade visual e fluxos de trabalho mais eficientes.
 
-Meu objetivo é criar ferramentas que unam **design, organização e tecnologia**, oferecendo uma experiência mais profissional para quem trabalha com projetos visuais, outfits, previews, painéis e personalização.
+*I'm the founder of ForgePed Studio, an independent creative studio developing game tools, scripts, interfaces, custom characters and digital assets.*
 
-> **Onde estilo, identidade e tecnologia são forjados.**
+## O que desenvolvo | What I build
 
----
+| Área | Projetos e soluções |
+| :--- | :--- |
+| **Game development** | Scripts, sistemas e ferramentas para jogos |
+| **Custom characters** | Custom Peds, MetaPeds, cabelos e personalização |
+| **Digital assets** | Modelagem, recursos e criação visual |
+| **UI & workflow** | Interfaces, editores e sistemas de organização |
 
-## ⚒️ Projeto Principal
-
-# TWS Identity Forge
-
-O **TWS Identity Forge** é uma ferramenta criada para construir, organizar e apresentar identidades visuais de forma moderna e prática.
-
-O projeto funciona como uma verdadeira **forja de identidade**, onde cada item, detalhe e categoria pode ser moldado para criar uma experiência visual única.
-
-Ele foi pensado para ajudar na criação de projetos digitais com mais controle, organização e personalidade.
-
----
-
-## ✨ O que o sistema oferece
-
-### 🎨 Criação Visual
-
-Estrutura para montar projetos com identidade própria, mantendo tudo organizado em uma interface moderna e intuitiva.
-
-### 👁️ Sistema de Preview
-
-Área dedicada para visualizar os itens aplicados e acompanhar o resultado do projeto em tempo real.
-
-### ⭐ Painel de Favoritos
-
-Sistema para salvar itens importantes por categorias, facilitando o acesso rápido aos elementos mais usados.
-
-### 🧩 Itens Aplicados
-
-Controle dos elementos já utilizados no projeto, permitindo visualizar, remover e organizar cada item com praticidade.
-
-### 🛠️ Painel de Ferramentas
-
-Área lateral com funções importantes para manter o fluxo de criação mais limpo, rápido e eficiente.
-
-### 💡 Sistema de Iluminação
-
-Recurso visual pensado para melhorar a apresentação dos itens e deixar o preview mais elegante.
-
-### 📝 Bloco de Notas
-
-Espaço para rascunhos, ideias rápidas, observações e planejamento durante o processo de criação.
-
-### 🎫 Central de Atendimento
-
-Modelo organizado para suporte, com categorias, prazos e direcionamento para melhorar a comunicação com clientes.
-
----
-
-## 🚀 Objetivo do Projeto
-
-O **TWS Identity Forge** nasceu com a ideia de ser mais do que uma ferramenta visual.
-
-Ele foi criado para ser uma base de criação, organização e apresentação de projetos, ajudando a transformar ideias soltas em algo mais completo, bonito e profissional.
-
-O foco é entregar:
-
-- 🎨 Visual moderno
-- 📁 Organização prática
-- 🖥️ Interface estilizada
-- ⚡ Experiência intuitiva
-- 🖤 Identidade única
-- 🛠️ Ferramentas úteis para criação
-- ✨ Personalização de projetos digitais
-
----
-
-## 🧠 Tecnologias e habilidades
+## Projeto em destaque | Featured project
 
 <div align="center">
-
-![HTML](https://img.shields.io/badge/HTML-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Design UI](https://img.shields.io/badge/UI%20Design-111111?style=for-the-badge)
-![Interface](https://img.shields.io/badge/Interface-111111?style=for-the-badge)
-![Customização](https://img.shields.io/badge/Customização-111111?style=for-the-badge)
-
+  <a href="https://forgeped.tebex.io/package/7901656">
+    <img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/8236577a7d576c4c94d175e066de2b2fdf6baa4c.png" alt="ForgePed Identity Forge" width="720" />
+  </a>
 </div>
 
----
+### ForgePed Identity Forge
 
-## 📌 Status
+Editor avançado de MetaPeds para RedM, desenvolvido para criadores, artistas e desenvolvedores que precisam de mais controle sobre a aparência dos personagens.
 
-Atualmente o **TWS Identity Forge** está em desenvolvimento e evolução constante.
+- Criação e edição de outfits e componentes.
+- Drawables, materiais, paletas e texturas.
+- Organização de assets, favoritos e projetos.
+- Preview de personagens e controles de câmera.
+- Fluxo de trabalho com XML.
 
-Novas funções, melhorias visuais e ajustes de experiência estão sendo adicionados para tornar o sistema cada vez mais completo, bonito e funcional.
+*Advanced MetaPed editor for RedM — outfits, components, materials, live character preview, asset organization and XML workflows.*
 
----
+[Conheça o projeto / View product](https://forgeped.tebex.io/package/7901656) · [Documentação / Documentation](https://docs.thewantedsolestudio.com/) · [Demonstração / Demo](https://www.youtube.com/watch?v=SpkbOfS1d1Y)
 
-## 🌐 Comunidade & Contato
+## Tecnologias e ferramentas | Technologies & tools
 
 <div align="center">
-
-<a href="https://discord.gg/qE29trG84u">
-
-<img src="https://img.shields.io/badge/Discord-The%20Wanted%20Sole%20Studio-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-
-</a>
-
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-161616?style=for-the-badge&amp;logo=lua&amp;logoColor=D8AE68" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&amp;logo=javascript&amp;logoColor=D8AE68" />
+  <img alt="HTML" src="https://img.shields.io/badge/HTML5-161616?style=for-the-badge&amp;logo=html5&amp;logoColor=D8AE68" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS3-161616?style=for-the-badge&amp;logo=css&amp;logoColor=D8AE68" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-161616?style=for-the-badge&amp;logo=python&amp;logoColor=D8AE68" />
+  <img alt="Blender" src="https://img.shields.io/badge/Blender-161616?style=for-the-badge&amp;logo=blender&amp;logoColor=D8AE68" />
 </div>
 
 ---
 
 <div align="center">
-
-## The Wanted Sole Studio
-
-### Identidade. Estilo. Tecnologia.
-
-**TWS Identity Forge**
-
-*Forjando experiências visuais com personalidade.*
-
-<br>
-
-⚒️ **Built by Valvesitor**
-
+  <h3>ForgePed Studio</h3>
+  <p>Built for creators.</p>
+  <p>© 2026 Valvesitor · ForgePed Studio</p>
 </div>
