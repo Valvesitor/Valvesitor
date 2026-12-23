@@ -5,7 +5,7 @@
 
   <h3>Creative Development &amp; Digital Assets</h3>
   <p>Design · Development · Customization</p>
-  <p><a href="https://forgeped.tebex.io/"><img alt="Official Store" src="https://img.shields.io/badge/OFFICIAL%20STORE-161616?style=for-the-badge&amp;logoColor=D8AE68"></a> <a href="https://docs.thewantedsolestudio.com/"><img alt="Documentation" src="https://img.shields.io/badge/DOCUMENTATION-D8AE68?style=for-the-badge&amp;logoColor=161616"></a> <a href="https://discord.gg/4f5At8hJqy"><img alt="Discord" src="https://img.shields.io/badge/DISCORD-161616?style=for-the-badge&amp;logo=discord&amp;logoColor=D8AE68"></a></p>
+  <p><a href="https://forgeped.tebex.io/"><img alt="Official Store" src="https://img.shields.io/badge/OFFICIAL%20STORE-161616?style=for-the-badge&amp;logoColor=D8AE68"></a> <a href="https://docs.thewantedsolestudio.com/"><img alt="Documentation" src="https://img.shields.io/badge/DOCUMENTATION-D8AE68?style=for-the-badge&amp;logoColor=161616"></a> <a href="https://discord.gg/E5y3RYgJvN"><img alt="Discord" src="https://img.shields.io/badge/DISCORD-161616?style=for-the-badge&amp;logo=discord&amp;logoColor=D8AE68"></a></p>
 </div>
 
 ---
